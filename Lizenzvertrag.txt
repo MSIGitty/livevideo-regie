@@ -1,0 +1,86 @@
+LIZENZVERTRAG FÜR DIE LIVEVIDEO-REGIE
+Stand: 23. Dezember 2026
+
+Bitte lesen Sie diesen Vertrag vor der Installation. Mit „Ich nehme den Lizenzvertrag an“ und dem Fortsetzen der Installation kommt er zwischen Ihnen (Nutzer) und Markus Spindler (Anbieter) zustande. Wenn Sie nicht zustimmen, brechen Sie die Installation ab.
+
+Installieren Sie für eine Kirchengemeinde, einen Verein oder eine andere Einrichtung, dann kommt der Vertrag mit dieser zustande. Sie bestätigen, dass Sie dafür zustimmen dürfen.
+
+
+1. WORUM ES GEHT
+
+Die Livevideo-Regie überträgt die Bilder mehrerer Handys im eigenen WLAN auf einen Beamer. Auf Knopfdruck nimmt sie Bild und Ton auf und setzt daraus nach der Veranstaltung ein Video zusammen. Der Anbieter stellt sie kostenlos zur Verfügung.
+
+
+2. WAS SIE DÜRFEN
+
+(1) Sie erhalten ein einfaches (nicht ausschließliches), kostenloses und zeitlich unbegrenztes Recht, die Livevideo-Regie auf beliebig vielen Rechnern zu installieren und für eigene Veranstaltungen zu nutzen.
+
+(2) Sie dürfen das unveränderte Setup mitsamt diesem Vertrag kostenlos weitergeben. Wer es von Ihnen erhält, schließt beim Installieren einen eigenen Vertrag mit dem Anbieter.
+
+(3) Nicht erlaubt ist es ohne Zustimmung des Anbieters, die Livevideo-Regie zu verkaufen, zu vermieten oder verändert weiterzugeben.
+
+(4) Ihre gesetzlichen Rechte bleiben bestehen. Dazu gehören eine notwendige Sicherungskopie, das Beobachten und Testen des Programms und das Dekompilieren in den Grenzen des Gesetzes (§ 69d Abs. 2 und 3, § 69e, § 69g Abs. 2 UrhG).
+
+(5) Alle übrigen Rechte an der Livevideo-Regie bleiben beim Anbieter.
+
+
+3. BESTANDTEILE ANDERER HERSTELLER
+
+(1) Das Setup enthält Software anderer Hersteller. Für sie gilt nicht Ziffer 2, sondern allein deren eigene Lizenz:
+
+- MediaMTX: MIT-Lizenz
+- .NET und ASP.NET Core (Microsoft): MIT-Lizenz
+- QRCoder: MIT-Lizenz
+- ffmpeg und ffprobe: GNU General Public License, Version 3 (GPLv3)
+
+(2) ffmpeg und ffprobe sind eigenständige Programme, die die Livevideo-Regie nur aufruft. Sie dürfen sie nach der GPLv3 nutzen, untersuchen, verändern und weitergeben. Dieser Vertrag schränkt das nicht ein.
+
+(3) Die Lizenztexte und die Hinweise zum Quelltext von ffmpeg liegen nach der Installation im Ordner „lizenzen“.
+
+
+4. KEINE ZUSAGEN ZU BETRIEB UND PFLEGE
+
+(1) Die Livevideo-Regie wird so überlassen, wie sie ist. Der Anbieter sichert keine bestimmten Eigenschaften zu und schuldet weder Aktualisierungen noch Unterstützung.
+
+(2) Handys, WLAN, Rechner und Beamer können ausfallen. Proben Sie vor jeder wichtigen Veranstaltung mit Ihren eigenen Geräten. Für Zwecke, bei denen ein Ausfall Menschen gefährden kann, zum Beispiel zur Überwachung von Notausgängen, ist die Livevideo-Regie nicht bestimmt.
+
+
+5. HAFTUNG
+
+(1) Weil die Überlassung kostenlos ist, gelten die gesetzlichen Regeln über die Schenkung (§§ 516 ff. BGB). Danach haftet der Anbieter
+
+a) für Schäden durch Vorsatz und grobe Fahrlässigkeit (§ 521 BGB),
+b) für Rechts- und Sachmängel der Livevideo-Regie, wenn er sie arglistig verschwiegen hat (§§ 523, 524 BGB).
+
+(2) Dieser Vertrag schränkt keine Haftung ein, die gesetzlich nicht ausgeschlossen oder begrenzt werden darf. Das gilt besonders für Vorsatz und grobe Fahrlässigkeit, für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit und für Ansprüche nach dem Produkthaftungsgesetz, soweit es anwendbar ist.
+
+
+6. BILD, TON UND DATENSCHUTZ
+
+(1) Für Bilder, Ton und Aufnahmen ist verantwortlich, wer die Veranstaltung durchführt, nicht der Anbieter. Die Livevideo-Regie arbeitet ohne Internet und überträgt keine Daten an den Anbieter. Aufnahmen bleiben auf Ihrem Rechner.
+
+(2) Klären Sie vor der Veranstaltung, was für Sie gilt. Besonders wichtig sind:
+
+- Datenschutz: In der evangelischen Kirche gilt das EKD-Datenschutzgesetz (DSG-EKD), in der katholischen Kirche das Gesetz über den Kirchlichen Datenschutz (KDG), sonst in der Regel die Datenschutz-Grundverordnung (DSGVO). Informieren Sie die Anwesenden, dass gefilmt wird. Auskunft gibt die zuständige Datenschutzstelle.
+- Kinder: Nehmen Sie Kinder nur auf, wenn die Sorgeberechtigten vorher eingewilligt haben. Ältere Kinder und Jugendliche sollten auch selbst zustimmen.
+- Recht am eigenen Bild: Bilder von Personen dürfen grundsätzlich nur mit deren Einwilligung verbreitet oder öffentlich gezeigt werden. Ausnahmen stehen in § 23 KunstUrhG.
+- Ton: Wer das nichtöffentlich gesprochene Wort eines anderen unbefugt aufnimmt, macht sich strafbar (§ 201 StGB). Während der Aufnahme gehen auch Gespräche neben einem Handy mit.
+- Musik, Texte und Theaterstücke: Aufführen, Aufnehmen und Veröffentlichen können Rechte anderer berühren und zum Beispiel eine Lizenz der GEMA erfordern.
+
+(3) Die Seite mit den Aufnahmen kann jeder öffnen, der im selben WLAN ist. Geben Sie das WLAN-Passwort nur an Mitwirkende, und löschen Sie Aufnahmen, die Sie nicht mehr brauchen.
+
+(4) Diese Hinweise sind nicht vollständig und ersetzen keine Rechtsberatung.
+
+
+7. ENDE DES VERTRAGS
+
+(1) Sie können den Vertrag jederzeit beenden, indem Sie die Livevideo-Regie deinstallieren und Ihre Kopien löschen.
+
+(2) Verstoßen Sie schwerwiegend gegen Ziffer 2 und stellen Sie das trotz Aufforderung nicht ab, kann der Anbieter den Vertrag kündigen. Die Rechte an den Bestandteilen nach Ziffer 3 bleiben davon unberührt.
+
+
+8. SCHLUSSBESTIMMUNGEN
+
+(1) Es gilt deutsches Recht ohne das UN-Kaufrecht. Verbraucher behalten den Schutz, den ihnen zwingende Vorschriften des Staates geben, in dem sie ihren gewöhnlichen Aufenthalt haben.
+
+(2) Ist eine Bestimmung unwirksam, bleibt der Vertrag im Übrigen wirksam. An die Stelle der unwirksamen Bestimmung tritt die gesetzliche Regelung (§ 306 BGB).

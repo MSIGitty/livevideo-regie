@@ -1,0 +1,26 @@
+Software anderer Hersteller in diesem Setup
+
+MediaMTX 1.22.1
+  Verteilt die Bilder der Handys und nimmt sie auf. MIT-Lizenz, Text in mediamtx.txt.
+  https://github.com/bluenviron/mediamtx
+
+.NET und ASP.NET Core 10
+  Laufzeitumgebung, im Programm Livevideo-Regie.exe enthalten. MIT-Lizenz, Texte in dotnet.txt und aspnetcore.txt,
+  Hinweise auf weitere Bestandteile in dotnet-hinweise.txt und aspnetcore-hinweise.txt.
+  https://github.com/dotnet
+
+QRCoder 1.6.0
+  Zeichnet die QR-Codes der Übersicht. MIT-Lizenz, Text in qrcoder.txt.
+  https://github.com/codebude/QRCoder
+
+ffmpeg und ffprobe 9.0.2 (essentials_build von www.gyan.dev, unverändert)
+  Setzen nach der Veranstaltung das Programmvideo zusammen. GNU General Public License Version 3, Text in ffmpeg-GPLv3.txt.
+  Eigenständige Programme im Ordner „ffmpeg“. Sie dürfen durch eine andere Fassung ersetzt werden.
+  Quelltext von ffmpeg zu genau dieser Fassung:
+    https://github.com/FFmpeg/FFmpeg/commit/946fcce07b
+  Einstellungen beim Übersetzen und Versionen der eingebauten Bibliotheken (x264, x265 und weitere): ffmpeg-readme.txt
+  Herausgeber der Windows-Fassung, mit Verweisen auf die Quelltexte:
+    https://www.gyan.dev/ffmpeg/builds/
+    https://github.com/GyanD/codexffmpeg/releases/tag/9.0.2
+
+Das Setup ist mit NSIS gebaut (https://nsis.sourceforge.io), Text in nsis.txt.
