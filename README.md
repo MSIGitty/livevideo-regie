@@ -1,8 +1,8 @@
 # Livevideo-Regie
 
 Mehrere Handys filmen, eine Person wählt auf dem Laptop oder Tablet das Bild, der Beamer zeigt es live. Gedacht für
-Gottesdienste, Krippenspiele und andere Veranstaltungen in der Kirche. Alles läuft im eigenen WLAN, ohne Internet und
-ohne App auf den Handys.
+Aufführungen, Konzerte, Feiern und andere Veranstaltungen. Alles läuft im eigenen WLAN, ohne Internet und ohne App auf
+den Handys.
 
 ## Herunterladen
 

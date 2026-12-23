@@ -3,7 +3,7 @@ Stand: 23. Dezember 2026
 
 Bitte lesen Sie diesen Vertrag vor der Installation. Mit „Ich nehme den Lizenzvertrag an“ und dem Fortsetzen der Installation kommt er zwischen Ihnen (Nutzer) und Markus Spindler (Anbieter) zustande. Wenn Sie nicht zustimmen, brechen Sie die Installation ab.
 
-Installieren Sie für eine Kirchengemeinde, einen Verein oder eine andere Einrichtung, dann kommt der Vertrag mit dieser zustande. Sie bestätigen, dass Sie dafür zustimmen dürfen.
+Installieren Sie für einen Verein, eine Schule, eine Gemeinde oder eine andere Einrichtung, dann kommt der Vertrag mit dieser zustande. Sie bestätigen, dass Sie dafür zustimmen dürfen.
 
 
 1. WORUM ES GEHT
@@ -61,7 +61,7 @@ b) für Rechts- und Sachmängel der Livevideo-Regie, wenn er sie arglistig versc
 
 (2) Klären Sie vor der Veranstaltung, was für Sie gilt. Besonders wichtig sind:
 
-- Datenschutz: In der evangelischen Kirche gilt das EKD-Datenschutzgesetz (DSG-EKD), in der katholischen Kirche das Gesetz über den Kirchlichen Datenschutz (KDG), sonst in der Regel die Datenschutz-Grundverordnung (DSGVO). Informieren Sie die Anwesenden, dass gefilmt wird. Auskunft gibt die zuständige Datenschutzstelle.
+- Datenschutz: In der Regel gilt die Datenschutz-Grundverordnung (DSGVO). Manche Träger haben eigene Datenschutzgesetze, zum Beispiel das DSG-EKD oder das KDG. Informieren Sie die Anwesenden, dass gefilmt wird. Auskunft gibt die zuständige Datenschutzstelle.
 - Kinder: Nehmen Sie Kinder nur auf, wenn die Sorgeberechtigten vorher eingewilligt haben. Ältere Kinder und Jugendliche sollten auch selbst zustimmen.
 - Recht am eigenen Bild: Bilder von Personen dürfen grundsätzlich nur mit deren Einwilligung verbreitet oder öffentlich gezeigt werden. Ausnahmen stehen in § 23 KunstUrhG.
 - Ton: Wer das nichtöffentlich gesprochene Wort eines anderen unbefugt aufnimmt, macht sich strafbar (§ 201 StGB). Während der Aufnahme gehen auch Gespräche neben einem Handy mit.
